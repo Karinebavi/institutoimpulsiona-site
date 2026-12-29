@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://karinebavi.github.io/institutoimpulsiona-site/sitemap.xml
+Sitemap: https://www.institutoimpulsiona.com.br/sitemap.xml
